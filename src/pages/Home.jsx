@@ -333,7 +333,7 @@ function Home() {
                         className="cs-rise cs-design-canvas relative mx-auto w-full max-w-[43rem] lg:mx-0 lg:ml-auto"
                         style={{ animationDelay: "200ms" }}
                     >
-                        <div aria-hidden="true" className="cs-canvas-glow absolute -inset-6 -z-10 rounded-[3rem]" />
+                        <div aria-hidden="true" className="cs-canvas-glow pointer-events-none absolute -inset-14 -z-10" />
 
                         <div className="cs-web-presentation relative overflow-hidden rounded-[1.4rem] border">
                             <div className="cs-browser-bar flex items-center gap-2 border-b px-4 py-3">

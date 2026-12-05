@@ -447,8 +447,9 @@ textarea:focus {
 
 .cs-canvas-glow {
   background:
-    radial-gradient(ellipse at 68% 30%, rgba(25, 195, 255, 0.16), transparent 60%),
-    radial-gradient(ellipse at 18% 72%, rgba(31, 107, 255, 0.17), transparent 64%);
+    radial-gradient(ellipse 46% 42% at 68% 32%, rgba(25, 195, 255, 0.18), transparent 100%),
+    radial-gradient(ellipse 44% 40% at 24% 68%, rgba(31, 107, 255, 0.18), transparent 100%);
+  filter: blur(24px);
 }
 
 .cs-web-presentation {
