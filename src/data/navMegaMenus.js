@@ -202,7 +202,7 @@ export const megaMenus = {
             {
                 heading: "Direct Contact",
                 links: [
-                    { label: "hello@codeshyn.com", href: "mailto:hello@codeshyn.com" },
+                    { label: "codeshyn.infor@gmail.com", href: "mailto:codeshyn.infor@gmail.com" },
                     { label: "Contact page", to: "/contact" },
                 ],
             },

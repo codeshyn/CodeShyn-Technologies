@@ -172,11 +172,11 @@ function Navbar() {
                         {/* Contact & Action Links */}
                         <div className="flex items-center gap-4 sm:gap-5">
                             <a
-                                href="mailto:hello@codeshyn.com"
+                                href="mailto:codeshyn.infor@gmail.com"
                                 className="hidden items-center gap-1.5 text-xs font-medium text-[var(--text)] transition-colors hover:text-[var(--accent)] md:inline-flex"
                             >
                                 <Mail size={13} aria-hidden="true" className="text-[var(--accent)]" />
-                                hello@codeshyn.com
+                                codeshyn.infor@gmail.com
                             </a>
 
                             <Link

@@ -70,11 +70,11 @@ function Footer() {
                             <h3 className="mb-5 text-sm font-bold text-[var(--text-h)]">Contact</h3>
                             <div className="space-y-4">
                                 <a
-                                    href="mailto:hello@codeshyn.com"
+                                    href="mailto:codeshyn.infor@gmail.com"
                                     className="group flex items-start gap-3 text-sm text-[var(--text)] transition-colors hover:text-[var(--accent)]"
                                 >
                                     <Mail size={17} className="mt-0.5 shrink-0 text-[var(--accent-secondary)]" />
-                                    hello@codeshyn.com
+                                    codeshyn.infor@gmail.com
                                 </a>
                                 <p className="flex items-start gap-3 text-sm text-[var(--text)]">
                                     <MapPin size={17} className="mt-0.5 shrink-0 text-[var(--accent-secondary)]" />
