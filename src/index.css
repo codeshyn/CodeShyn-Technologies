@@ -414,6 +414,14 @@ textarea:focus {
   outline: none;
 }
 
+.cs-glow-accent {
+  background: radial-gradient(circle, var(--accent-bg) 0%, transparent 70%);
+}
+
+.cs-glow-aqua {
+  background: radial-gradient(circle, var(--brand-glow) 0%, transparent 70%);
+}
+
 .page-hero {
   position: relative;
   isolation: isolate;
@@ -425,11 +433,10 @@ textarea:focus {
   right: 8%;
   bottom: 0;
   z-index: -1;
-  width: 11rem;
-  height: 11rem;
+  width: 20rem;
+  height: 20rem;
   border-radius: 999px;
-  background: var(--brand-glow);
-  filter: blur(70px);
+  background: radial-gradient(circle, var(--brand-glow) 0%, transparent 70%);
   pointer-events: none;
 }
 
@@ -440,9 +447,8 @@ textarea:focus {
 
 .cs-canvas-glow {
   background:
-    radial-gradient(ellipse at 68% 30%, rgba(25, 195, 255, 0.16), transparent 49%),
-    radial-gradient(ellipse at 18% 72%, rgba(31, 107, 255, 0.17), transparent 54%);
-  filter: blur(26px);
+    radial-gradient(ellipse at 68% 30%, rgba(25, 195, 255, 0.16), transparent 60%),
+    radial-gradient(ellipse at 18% 72%, rgba(31, 107, 255, 0.17), transparent 64%);
 }
 
 .cs-web-presentation {

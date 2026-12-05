@@ -42,7 +42,7 @@ function About() {
     return (
         <div className="overflow-hidden bg-[var(--bg)] text-[var(--text)]">
             <section className="relative isolate px-6 pb-16 pt-16 sm:pt-20 md:pb-24 md:pt-28">
-                <div aria-hidden="true" className="pointer-events-none absolute right-0 top-0 -z-10 h-80 w-80 rounded-full bg-[var(--accent-bg)] blur-[100px]" />
+                <div aria-hidden="true" className="cs-glow-accent pointer-events-none absolute right-0 top-0 -z-10 h-[28rem] w-[28rem] rounded-full" />
                 <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
                     <div>
                         <p

@@ -267,8 +267,8 @@ function Home() {
             {/* ------------------------------------------------------------ */}
             <section className="page-hero relative isolate px-6 pb-16 pt-6 sm:px-8 sm:pt-8 md:pb-20 md:pt-10 lg:px-10">
                 <div aria-hidden="true" className="cs-dots pointer-events-none absolute inset-0 -z-10" />
-                <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-24 -z-10 h-[28rem] w-[28rem] rounded-full bg-[var(--accent-bg)] blur-[130px]" />
-                <div aria-hidden="true" className="pointer-events-none absolute -left-24 bottom-0 -z-10 h-72 w-72 rounded-full bg-[var(--brand-glow)] blur-[110px]" />
+                <div aria-hidden="true" className="cs-glow-accent pointer-events-none absolute -right-24 -top-24 -z-10 h-[36rem] w-[36rem] rounded-full" />
+                <div aria-hidden="true" className="cs-glow-aqua pointer-events-none absolute -left-24 bottom-0 -z-10 h-96 w-96 rounded-full" />
 
                 <div className="relative mx-auto grid w-full max-w-[90rem] items-center gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10">
                     {/* Copy */}
@@ -537,7 +537,7 @@ function Home() {
                     <div className="grid gap-5 lg:grid-cols-[1.3fr_1fr]">
                         {/* Feature: complex work, simplified */}
                         <article className="relative overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-7 sm:p-9">
-                            <div aria-hidden="true" className="absolute -right-24 -top-28 h-64 w-64 rounded-full bg-[var(--accent-bg)] blur-3xl" />
+                            <div aria-hidden="true" className="cs-glow-accent pointer-events-none absolute -right-24 -top-28 h-80 w-80 rounded-full" />
                             <div className="relative grid h-full gap-8 md:grid-cols-[1fr_0.9fr] md:items-center">
                                 <div>
                                     <h3 className="text-2xl font-bold tracking-tight text-[var(--text-h)] sm:text-3xl">
@@ -933,8 +933,8 @@ function Home() {
             <section className="px-4 pb-20 pt-8 sm:px-8 sm:pb-24 lg:px-10">
                 <div className="relative isolate mx-auto w-full max-w-[90rem] overflow-hidden rounded-[2rem] border border-[var(--border)] bg-[var(--bg-secondary)] px-6 py-12 shadow-[0_32px_100px_rgba(8,21,38,0.22)] sm:px-10 sm:py-16 md:px-14 lg:px-20">
                     <div aria-hidden="true" className="cs-dots-light absolute inset-0 -z-10 opacity-25" />
-                    <div aria-hidden="true" className="absolute -right-32 -top-40 -z-10 h-[26rem] w-[26rem] rounded-full bg-[var(--accent)] opacity-[0.14] blur-[120px]" />
-                    <div aria-hidden="true" className="absolute -bottom-32 left-1/3 -z-10 h-72 w-72 rounded-full bg-[var(--accent-secondary)] opacity-[0.10] blur-[110px]" />
+                    <div aria-hidden="true" className="cs-glow-accent pointer-events-none absolute -right-32 -top-40 -z-10 h-[34rem] w-[34rem] rounded-full" />
+                    <div aria-hidden="true" className="cs-glow-aqua pointer-events-none absolute -bottom-32 left-1/3 -z-10 h-96 w-96 rounded-full" />
 
                     <div className="grid items-end gap-10 lg:grid-cols-[1.05fr_0.95fr]">
                         <div>

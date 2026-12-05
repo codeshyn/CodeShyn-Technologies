@@ -29,7 +29,7 @@ function Footer() {
     return (
         <footer className="relative overflow-hidden border-t border-[var(--border)] bg-[var(--bg-secondary)]">
             <div className="relative">
-                <div aria-hidden="true" className="pointer-events-none absolute right-[-8rem] top-[-12rem] h-96 w-96 rounded-full bg-[var(--accent-bg)] blur-[120px]" />
+                <div aria-hidden="true" className="cs-glow-accent pointer-events-none absolute right-[-8rem] top-[-12rem] h-[30rem] w-[30rem] rounded-full" />
 
                 <div className="mx-auto w-full px-6 sm:px-8 md:px-10">
                     <div className="grid gap-10 py-12 md:grid-cols-2 lg:grid-cols-[1.4fr_0.55fr_0.85fr_0.6fr_1.25fr] lg:gap-8">

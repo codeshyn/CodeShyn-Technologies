@@ -70,7 +70,7 @@ function Services() {
     return (
         <div className="overflow-hidden bg-[var(--bg)] text-[var(--text)]">
             <section className="relative isolate px-6 pb-16 pt-16 sm:pt-20 md:pb-24 md:pt-28">
-                <div aria-hidden="true" className="pointer-events-none absolute -left-20 top-0 -z-10 h-80 w-80 rounded-full bg-[var(--accent-bg)] blur-[100px]" />
+                <div aria-hidden="true" className="cs-glow-accent pointer-events-none absolute -left-20 top-0 -z-10 h-[28rem] w-[28rem] rounded-full" />
                 <div className="mx-auto max-w-7xl">
                     <p
                         className="cs-rise mb-5 text-xs font-bold uppercase tracking-[0.18em] text-[var(--accent)]"
