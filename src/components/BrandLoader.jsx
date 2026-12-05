@@ -3,8 +3,7 @@ import { useEffect, useState } from "react";
 function BrandLoader({ onFinished }) {
     const [exiting, setExiting] = useState(false);
     const [theme] = useState(
-        () => localStorage.getItem("theme") ||
-            (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+        () => localStorage.getItem("theme") || "light"
     );
 
     const light = theme === "light";

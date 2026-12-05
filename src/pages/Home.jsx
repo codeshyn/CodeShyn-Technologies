@@ -190,18 +190,6 @@ const focusRing =
     "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]";
 
 /* -------------------------------------------------------------------------- */
-/*  Small pieces                                                              */
-/* -------------------------------------------------------------------------- */
-
-function SectionLabel({ children }) {
-    return (
-        <p className="mb-4 text-sm font-semibold text-[var(--accent)]">
-            {children}
-        </p>
-    );
-}
-
-/* -------------------------------------------------------------------------- */
 /*  Page                                                                      */
 /* -------------------------------------------------------------------------- */
 

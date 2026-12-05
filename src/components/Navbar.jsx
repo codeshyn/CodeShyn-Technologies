@@ -68,7 +68,7 @@ function Navbar() {
     const [scrolled, setScrolled] = useState(false);
 
     const [theme, setTheme] = useState(
-        () => localStorage.getItem("theme") || "dark"
+        () => localStorage.getItem("theme") || "light"
     );
 
     useEffect(() => {
